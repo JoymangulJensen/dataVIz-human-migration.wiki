@@ -5,4 +5,4 @@ This wiki will mainly contain the progress book of our Data Visualization projec
 
 [Go to the peer review of group 2](Peer-Review)
 
-[Go to progress sheet on 16-11-2017](07-12-2017)
+[Go to progress sheet on 07-12-2017](07-12-2017)
