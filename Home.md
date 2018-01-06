@@ -7,4 +7,4 @@ This wiki will mainly contain the progress book of our Data Visualization projec
 
 [Progress sheet on 23 December 2017](3.-Dec-23.-2017)
 
-[Progress sheet on 23 December 2017](4.-Jan-4.-2018)
+[Progress sheet on 4 January 2018](4.-Jan-4.-2018)
